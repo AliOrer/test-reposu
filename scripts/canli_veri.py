@@ -9,18 +9,21 @@ simdi = datetime.now(tz).strftime("%d.%m.%Y %H:%M")
 # 1. PİYASA VERİLERİ (USD, EUR, BTC, GRAM ALTIN)
 usd_try, eur_try, btc_usd, gram_altin = "Veri yok", "Veri yok", "Veri yok", "Veri yok"
 try:
+    # USD ve EUR kurları (Frankfurter API)
     kur_res = requests.get("https://api.frankfurter.app/latest?from=USD&to=TRY,EUR", timeout=10).json()
     usd_val = kur_res['rates']['TRY']
     eur_val = usd_val / kur_res['rates']['EUR']
     usd_try = f"{usd_val:.2f} ₺"
     eur_try = f"{eur_val:.2f} ₺"
 
-    # Binance API üzerinden BTC ve Ons Altın (PAXG)
-    btc_res = requests.get("https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT", timeout=10).json()
-    btc_usd = f"${float(btc_res['price']):,.0f}"
+    # ABD IP engeline takılmayan CoinGecko API üzerinden BTC ve Ons Altın (PAXG)
+    cg_url = "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,pax-gold&vs_currencies=usd"
+    cg_res = requests.get(cg_url, timeout=10).json()
 
-    paxg_res = requests.get("https://api.binance.com/api/v3/ticker/price?symbol=PAXGUSDT", timeout=10).json()
-    ons_usd = float(paxg_res['price'])
+    btc_val = cg_res['bitcoin']['usd']
+    btc_usd = f"${btc_val:,.0f}"
+
+    ons_usd = cg_res['pax-gold']['usd']
     # 1 Ons = 31.1034768 Gram
     gram_val = (ons_usd / 31.1034768) * usd_val
     gram_altin = f"{gram_val:,.2f} ₺"
@@ -30,7 +33,6 @@ except Exception as e:
 # 2. İZMİR HAVA DURUMU VE HAVA KALİTESİ (Open-Meteo API)
 hava_ozet, hava_kalitesi = "Veri yok", "Veri yok"
 try:
-    # İzmir koordinatları: 38.4237, 27.1428
     meteo_url = "https://api.open-meteo.com/v1/forecast?latitude=38.4237&longitude=27.1428&current=temperature_2m,relative_humidity_2m,apparent_temperature,wind_speed_10m"
     m_res = requests.get(meteo_url, timeout=10).json()['current']
     hava_ozet = f"{m_res['temperature_2m']}°C (Hissedilen: {m_res['apparent_temperature']}°C) | Nem: %{m_res['relative_humidity_2m']} | Rüzgar: {m_res['wind_speed_10m']} km/s"
@@ -46,7 +48,8 @@ deprem_satirlari = ""
 try:
     dep_res = requests.get("https://api.orhanaydogdu.com.tr/deprem/kandilli/live?limit=5", timeout=10).json()
     for d in dep_res.get('result', [])[:5]:
-        tarih = d.get('date', '')
+        # API güncellemesi sonrası tarih alanı 'date_time' olarak dönmektedir
+        tarih = d.get('date_time') or d.get('date') or '-'
         yer = d.get('title', 'Bilinmiyor')
         buyukluk = d.get('mag', '-')
         derinlik = d.get('depth', '-')
