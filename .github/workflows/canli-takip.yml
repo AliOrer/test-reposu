@@ -29,5 +29,5 @@ jobs:
         run: |
           git config --global user.name "AliOrer"
           git config --global user.email "nemetosce@gmail.com"
-          git add CANLI_TAKIP.md
+          git add README.md
           git diff --quiet && git diff --staged --quiet || (git commit -m "data: saatlik canli veri guncellendi" && git push)
