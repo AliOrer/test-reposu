@@ -2,8 +2,8 @@ name: Gunluk Veri Guncelleme
 
 on:
   schedule:
-    # UTC 09:00 = Türkiye Saati (UTC+3) 12:00
-    - cron: '0 9 * * *'
+    # UTC 06:00 = Türkiye Saati (UTC+3) 9:00
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 jobs:
