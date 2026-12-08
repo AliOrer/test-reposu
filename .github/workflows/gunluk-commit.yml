@@ -1,0 +1,32 @@
+name: Gunluk Otomatik Commit
+
+on:
+  schedule:
+    # UTC saat dilimine göre çalışır. Türkiye saati (UTC+3) ile 12:00 için '0 9 * * *' yazılır.
+    - cron: '0 9 * * *'
+  
+  # Beklemeden "Actions" sekmesinden manuel tetikleyip test edebilmek için:
+  workflow_dispatch:
+
+jobs:
+  auto-commit:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Repodaki mevcut dosyaları sanal makineye çeker
+      - name: Repoyu Klonla
+        uses: actions/checkout@v4
+
+      # 2. Dosyada değişiklik yapar (Örn: log.txt dosyasına tarih ve saat ekler)
+      - name: Dosyayi Guncelle
+        run: |
+          TZ='Europe/Istanbul' date "+%Y-%m-%d %H:%M:%S - Gunluk otomatik kayit" >> log.txt
+
+      # 3. Değişikliği kendi kullanıcı adın ve e-postan ile commit ve push yapar
+      - name: Commit ve Push Yap
+        run: |
+          git config --global user.name "AliOrer"
+          git config --global user.email "nemetosce@gmail.com"
+          git add log.txt
+          git commit -m "chore: gunluk otomatik guncelleme"
+          git push
