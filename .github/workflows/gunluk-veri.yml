@@ -23,7 +23,7 @@ jobs:
         run: pip install requests pytz
 
       - name: Python Betigini Calistir
-        run: python guncelle.py
+        run: python scripts/guncelle.py
 
       - name: Degisiklikleri Commit ve Push Yap
         run: |
