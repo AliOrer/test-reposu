@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **08.12.2026 15:14** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **09.12.2026 01:55** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
-| **USD / TRY** | 51.02 ₺ |
-| **EUR / TRY** | 55.43 ₺ |
-| **Gram Altın** | 6,161.96 ₺ |
-| **Bitcoin (BTC)** | $47,841 |
+| **USD / TRY** | 51.04 ₺ |
+| **EUR / TRY** | 55.35 ₺ |
+| **Gram Altın** | 6,136.60 ₺ |
+| **Bitcoin (BTC)** | $47,482 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 8.3°C (Hissedilen: 4.5°C) | Nem: %38 | Rüzgar: 7.4 km/s
-* **Hava Kalitesi:** AQI: 29 | PM2.5: 9.3 | UV İndeksi: 1.05
+* **Hava Durumu:** -1.6°C (Hissedilen: -5.1°C) | Nem: %76 | Rüzgar: 5.0 km/s
+* **Hava Kalitesi:** AQI: 57 | PM2.5: 42.2 | UV İndeksi: 0.0
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-08 15:03:33 | **1.9** | 14.4 km | ARITOPRAK-PUTURGE (MALATYA) |
-| 2026-12-08 15:01:25 | **1.8** | 18.5 km | YIGITLER-KARLIOVA (BINGOL) |
-| 2026-12-08 14:51:51 | **1.7** | 16.6 km | DURASILLI-(MANISA) |
-| 2026-12-08 14:50:03 | **2** | 5.4 km | KOSELER-OVACIK (TUNCELI) |
-| 2026-12-08 14:39:53 | **1.9** | 3.7 km | BALTAKOY-(AYDIN) |
+| 2026-12-09 01:41:29 | **2.5** | 86.1 km | GIRIT ADASI (AKDENIZ) |
+| 2026-12-09 01:38:54 | **1.6** | 4.9 km | DURASILLI-(MANISA) |
+| 2026-12-09 01:32:05 | **1.4** | 19 km | KUSADASI KORFEZI (EGE DENIZI) |
+| 2026-12-09 01:25:21 | **1.4** | 25.2 km | KIZOREN-KARATAY (KONYA) |
+| 2026-12-09 01:12:02 | **1.4** | 7.6 km | KOPENEZ-GEDIZ (KUTAHYA) |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
-* **Anlık Konum:** Enlem: `51.0861` | Boylam: `-27.0774` ([Haritada Gör](https://www.google.com/maps?q=51.0861,-27.0774))
+* **Anlık Konum:** Enlem: `38.8738` | Boylam: `130.6958` ([Haritada Gör](https://www.google.com/maps?q=38.8738,130.6958))
