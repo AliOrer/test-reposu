@@ -6,7 +6,7 @@ import pytz
 tz = pytz.timezone('Europe/Istanbul')
 simdi = datetime.now(tz).strftime("%d.%m.%Y %H:%M")
 
-# 1. Güncel USD/TRY Kurunu Çek (API Key gerektirmez)
+# 1. Güncel USD/TRY Kurunu Çek
 try:
     kur_res = requests.get("https://api.frankfurter.app/latest?from=USD&to=TRY", timeout=10)
     kur_data = kur_res.json()
@@ -14,9 +14,9 @@ try:
 except Exception:
     usd_try = "Veri alınamadı"
 
-# 2. İzmir Hava Durumunu Çek (API Key gerektirmez)
+# 2. İzmir Hava Durumunu Santigrat (°C) Olarak Çek (&m parametresi ile)
 try:
-    hava_res = requests.get("https://wttr.in/Izmir?format=%c+%t+(Hissedilen:+%f)+-+%w", timeout=10)
+    hava_res = requests.get("https://wttr.in/Izmir?format=%c+%t+(Hissedilen:+%f)+-+%w&m", timeout=10)
     hava_durumu = hava_res.text.strip()
 except Exception:
     hava_durumu = "Veri alınamadı"
