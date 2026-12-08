@@ -1,0 +1,33 @@
+name: Gunluk Veri Guncelleme
+
+on:
+  schedule:
+    # UTC 09:00 = Türkiye Saati (UTC+3) 12:00
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+
+jobs:
+  veri-cek-ve-pushla:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repoyu Klonla
+        uses: actions/checkout@v4
+
+      - name: Python Ortamini Kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Gerekli Kutuphaneleri Yukle
+        run: pip install requests pytz
+
+      - name: Python Betigini Calistir
+        run: python guncelle.py
+
+      - name: Degisiklikleri Commit ve Push Yap
+        run: |
+          git config --global user.name "AliOrer"
+          git config --global user.email "nemetosce@gmail.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: gunluk doviz ve hava durumu guncellendi" && git push)
