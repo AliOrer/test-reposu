@@ -1,11 +1,11 @@
 # Günlük Otomatik Piyasa ve Hava Durumu Panosu
 
-Son Güncelleme: **12.12.2026 02:07** (TSİ)
+Son Güncelleme: **13.12.2026 00:52** (TSİ)
 
 | Gösterge | Güncel Değer |
 | :--- | :--- |
 | **USD / TRY** | 51.21 TL |
-| **İzmir Hava Durumu** | 🌦️  +50°F (Hissedilen: +46°F) - ↖7mph |
+| **İzmir Hava Durumu** | 🌧️  +53°F (Hissedilen: +49°F) - ↖9mph |
 
 ---
 *Bu dosya GitHub Actions tarafından her gün otomatik olarak güncellenmektedir.*
