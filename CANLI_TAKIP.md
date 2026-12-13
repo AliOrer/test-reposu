@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **12.12.2026 15:05** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **13.12.2026 07:59** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
 | **USD / TRY** | 51.21 ₺ |
 | **EUR / TRY** | 55.41 ₺ |
-| **Gram Altın** | 6,094.68 ₺ |
-| **Bitcoin (BTC)** | $47,656 |
+| **Gram Altın** | 6,103.04 ₺ |
+| **Bitcoin (BTC)** | $48,088 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 15.9°C (Hissedilen: 14.0°C) | Nem: %78 | Rüzgar: 18.1 km/s
-* **Hava Kalitesi:** AQI: 30 | PM2.5: 4.7 | UV İndeksi: 0.35
+* **Hava Durumu:** 7.0°C (Hissedilen: 4.2°C) | Nem: %76 | Rüzgar: 8.4 km/s
+* **Hava Kalitesi:** AQI: 33 | PM2.5: 5.5 | UV İndeksi: 0.0
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-12 13:22:32 | **1.6** | 12.1 km | TEKKEKOY-SARAYKOY (DENIZLI) |
-| 2026-12-12 13:17:36 | **1.1** | 25.6 km | MARMARA DENIZI |
-| 2026-12-12 12:59:34 | **1.1** | 0 km | AKDERE-SILIFKE (MERSIN) |
-| 2026-12-12 12:59:09 | **1.2** | 0 km | AKDERE-SILIFKE (MERSIN) |
-| 2026-12-12 12:38:17 | **1.9** | 6.1 km | ESKIYASSIPINAR-PINARBASI (KAYSERI) |
+| 2026-12-13 07:51:23 | **2.1** | 5 km | AKDENIZ |
+| 2026-12-13 07:35:16 | **3.8** | 50.8 km | AKDENIZ |
+| 2026-12-13 07:09:29 | **1.3** | 17.1 km | MIDILLI ADASI (EGE DENIZI) |
+| 2026-12-13 05:48:19 | **2.2** | 2.1 km | KOSELER-OVACIK (TUNCELI) |
+| 2026-12-13 05:38:08 | **2.2** | 9.7 km | AKDENIZ |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
-* **Anlık Konum:** Enlem: `51.5729` | Boylam: `-34.5084` ([Haritada Gör](https://www.google.com/maps?q=51.5729,-34.5084))
+* **Anlık Konum:** Enlem: `47.4251` | Boylam: `34.2573` ([Haritada Gör](https://www.google.com/maps?q=47.4251,34.2573))
