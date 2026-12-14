@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **13.12.2026 22:48** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **14.12.2026 11:51** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
 | **USD / TRY** | 51.21 ₺ |
 | **EUR / TRY** | 55.41 ₺ |
-| **Gram Altın** | 6,105.28 ₺ |
-| **Bitcoin (BTC)** | $47,917 |
+| **Gram Altın** | 6,038.95 ₺ |
+| **Bitcoin (BTC)** | $46,943 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 3.3°C (Hissedilen: 0.6°C) | Nem: %73 | Rüzgar: 3.1 km/s
-* **Hava Kalitesi:** AQI: 44 | PM2.5: 21.5 | UV İndeksi: 0.0
+* **Hava Durumu:** 7.5°C (Hissedilen: 5.3°C) | Nem: %65 | Rüzgar: 2.5 km/s
+* **Hava Kalitesi:** AQI: 50 | PM2.5: 13.1 | UV İndeksi: 1.0
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-13 22:09:59 | **1.1** | 7.8 km | IRIAGAC-YAZIHAN (MALATYA) |
-| 2026-12-13 22:02:18 | **2.3** | 5 km | YUNANISTAN |
-| 2026-12-13 21:13:46 | **1.5** | 15.2 km | AYVACIK-SAIMBEYLI (ADANA) |
-| 2026-12-13 21:09:58 | **1.3** | 5 km | ORTAOREN-EKINOZU (KAHRAMANMARAS) |
-| 2026-12-13 19:50:38 | **1.5** | 9.8 km | KALEKOY-GOKCEADA (CANAKKALE) |
+| 2026-12-14 10:51:01 | **2.1** | 10.7 km | UCKUYU-SULTANDAGI (AFYONKARAHISAR) |
+| 2026-12-14 10:36:34 | **1.6** | 13.7 km | YESILCELE-(BOLU) |
+| 2026-12-14 10:32:58 | **1.1** | 1.3 km | KOYUNOBA-SIMAV (KUTAHYA) |
+| 2026-12-14 10:32:38 | **2.2** | 3.4 km | AKDENIZ |
+| 2026-12-14 10:28:58 | **1.5** | 24.4 km | FETHIYE KORFEZI (AKDENIZ) |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
-* **Anlık Konum:** Enlem: `-50.3294` | Boylam: `36.0124` ([Haritada Gör](https://www.google.com/maps?q=-50.3294,36.0124))
+* **Anlık Konum:** Enlem: `51.1384` | Boylam: `-10.8643` ([Haritada Gör](https://www.google.com/maps?q=51.1384,-10.8643))
