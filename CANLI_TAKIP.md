@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **18.12.2026 21:33** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **19.12.2026 01:35** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
-| **USD / TRY** | 51.31 ₺ |
-| **EUR / TRY** | 54.95 ₺ |
-| **Gram Altın** | 6,002.66 ₺ |
-| **Bitcoin (BTC)** | $45,914 |
+| **USD / TRY** | 51.42 ₺ |
+| **EUR / TRY** | 55.04 ₺ |
+| **Gram Altın** | 6,004.92 ₺ |
+| **Bitcoin (BTC)** | $45,592 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 6.5°C (Hissedilen: 4.2°C) | Nem: %78 | Rüzgar: 4.7 km/s
-* **Hava Kalitesi:** AQI: 73 | PM2.5: 76.9 | UV İndeksi: 0.0
+* **Hava Durumu:** 3.6°C (Hissedilen: 1.3°C) | Nem: %91 | Rüzgar: 3.6 km/s
+* **Hava Kalitesi:** AQI: 56 | PM2.5: 43.8 | UV İndeksi: 0.0
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-18 18:09:59 | **3.3** | 11.9 km | GULPINAR ACIKLARI-CANAKKALE (EGE DENIZI) |
-| 2026-12-18 18:03:21 | **2.9** | 3.2 km | GIRIT ADASI (AKDENIZ) |
-| 2026-12-18 17:18:33 | **1.8** | 5.8 km | AKGUMUS-ANDIRIN (KAHRAMANMARAS) |
-| 2026-12-18 17:11:13 | **0.9** | 27.9 km | BUYUKOBA-ILGIN (KONYA) |
-| 2026-12-18 17:04:59 | **1.4** | 14.9 km | MIDILLI ADASI (EGE DENIZI) |
+| 2026-12-19 00:29:18 | **1.7** | 3.3 km | ALIBEYCAGILI-KIRIKHAN (HATAY) |
+| 2026-12-19 00:12:32 | **1.6** | 5 km | ALACALAR-KIRKAGAC (MANISA) |
+| 2026-12-19 00:11:42 | **2.4** | 9.1 km | KARACAKAS-SOMA (MANISA) |
+| 2026-12-18 23:29:44 | **2.2** | 5 km | OZAN-GOLBASI (ADIYAMAN) |
+| 2026-12-18 23:10:49 | **1.6** | 17.1 km | CAMLI-MARMARIS (MUGLA) |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
-* **Anlık Konum:** Veri yok
+* **Anlık Konum:** Enlem: `51.2733` | Boylam: `117.7125` ([Haritada Gör](https://www.google.com/maps?q=51.2733,117.7125))
