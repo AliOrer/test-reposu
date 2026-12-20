@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **20.12.2026 00:05** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **20.12.2026 03:20** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
 | **USD / TRY** | 51.42 ₺ |
 | **EUR / TRY** | 55.04 ₺ |
-| **Gram Altın** | 6,005.88 ₺ |
-| **Bitcoin (BTC)** | $46,964 |
+| **Gram Altın** | 6,007.10 ₺ |
+| **Bitcoin (BTC)** | $46,879 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 13.2°C (Hissedilen: 12.9°C) | Nem: %83 | Rüzgar: 3.6 km/s
-* **Hava Kalitesi:** AQI: 47 | PM2.5: 24.7 | UV İndeksi: 0.0
+* **Hava Durumu:** 12.9°C (Hissedilen: 12.3°C) | Nem: %78 | Rüzgar: 2.8 km/s
+* **Hava Kalitesi:** AQI: 41 | PM2.5: 13.3 | UV İndeksi: 0.0
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-19 23:46:55 | **2.5** | 10 km | OLUDENIZ ACIKLARI-MUGLA (AKDENIZ) |
-| 2026-12-19 23:43:14 | **4.1** | 21.5 km | UZUNYURT-FETHIYE (MUGLA) |
-| 2026-12-19 22:59:45 | **1.4** | 8.9 km | BASOREN-SUHUT (AFYONKARAHISAR) |
-| 2026-12-19 22:58:22 | **1.8** | 5 km | AKDENIZ |
-| 2026-12-19 22:53:30 | **1.5** | 5 km | BOLUKKAYA-PUTURGE (MALATYA) |
+| 2026-12-20 03:10:21 | **2.8** | 5 km | ULUSAR-MURADIYE (VAN) |
+| 2026-12-20 03:08:19 | **2.7** | 6.3 km | GIRIT ADASI (AKDENIZ) |
+| 2026-12-20 03:01:21 | **2.5** | 1.7 km | YAKINCAK-MURADIYE (VAN) |
+| 2026-12-20 03:00:15 | **2.2** | 7.5 km | DURUKKAS-MURADIYE (VAN) |
+| 2026-12-20 02:55:50 | **1.6** | 8.1 km | YALINDUZ-MURADIYE (VAN) |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
-* **Anlık Konum:** Enlem: `-48.4399` | Boylam: `-9.8523` ([Haritada Gör](https://www.google.com/maps?q=-48.4399,-9.8523))
+* **Anlık Konum:** Enlem: `-27.2755` | Boylam: `-20.1808` ([Haritada Gör](https://www.google.com/maps?q=-27.2755,-20.1808))
