@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **21.12.2026 09:43** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **21.12.2026 19:30** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
-| **USD / TRY** | 51.42 ₺ |
-| **EUR / TRY** | 55.04 ₺ |
-| **Gram Altın** | 6,003.26 ₺ |
-| **Bitcoin (BTC)** | $45,904 |
+| **USD / TRY** | 51.44 ₺ |
+| **EUR / TRY** | 55.07 ₺ |
+| **Gram Altın** | 5,961.84 ₺ |
+| **Bitcoin (BTC)** | $45,099 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 11.3°C (Hissedilen: 10.1°C) | Nem: %77 | Rüzgar: 3.8 km/s
-* **Hava Kalitesi:** AQI: 46 | PM2.5: 10.2 | UV İndeksi: 0.1
+* **Hava Durumu:** 15.7°C (Hissedilen: 15.3°C) | Nem: %69 | Rüzgar: 2.9 km/s
+* **Hava Kalitesi:** AQI: 47 | PM2.5: 14.0 | UV İndeksi: 0.0
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-21 08:23:39 | **1.7** | 4.2 km | POSTKABASAKAL-KOZAN (ADANA) |
-| 2026-12-21 08:18:34 | **1.5** | 22.5 km | YENIKOY-REFAHIYE (ERZINCAN) |
-| 2026-12-21 08:17:16 | **1.2** | 24.1 km | GOKOVA KORFEZI (EGE DENIZI) |
-| 2026-12-21 07:52:37 | **2.3** | 1.3 km | AKDENIZ |
-| 2026-12-21 07:36:15 | **1.7** | 4.6 km | KARACAKAS-SOMA (MANISA) |
+| 2026-12-21 19:09:17 | **1.5** | 8.3 km | KOSK KOYU-MURADIYE (VAN) |
+| 2026-12-21 19:01:55 | **2.3** | 5 km | CAYIRLI-KURTALAN (SIIRT) |
+| 2026-12-21 18:49:13 | **2** | 8 km | YALINDUZ-MURADIYE (VAN) |
+| 2026-12-21 18:14:51 | **2.2** | 7.3 km | ACIKYOL-MURADIYE (VAN) |
+| 2026-12-21 18:10:03 | **3.9** | 6.7 km | YAKINCAK-MURADIYE (VAN) |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
 * **Anlık Konum:** Veri yok
