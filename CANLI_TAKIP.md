@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **23.12.2026 17:34** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **23.12.2026 23:22** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
 | **USD / TRY** | 51.46 ₺ |
-| **EUR / TRY** | 55.01 ₺ |
-| **Gram Altın** | 5,901.65 ₺ |
-| **Bitcoin (BTC)** | $46,566 |
+| **EUR / TRY** | 54.95 ₺ |
+| **Gram Altın** | 5,943.20 ₺ |
+| **Bitcoin (BTC)** | $47,108 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 17.3°C (Hissedilen: 17.0°C) | Nem: %61 | Rüzgar: 1.8 km/s
-* **Hava Kalitesi:** AQI: 42 | PM2.5: 16.7 | UV İndeksi: 0.1
+* **Hava Durumu:** 10.7°C (Hissedilen: 9.7°C) | Nem: %84 | Rüzgar: 3.8 km/s
+* **Hava Kalitesi:** AQI: 63 | PM2.5: 56.6 | UV İndeksi: 0.0
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-23 16:45:56 | **1.9** | 2.6 km | BALAKLI-MURADIYE (VAN) |
-| 2026-12-23 16:04:16 | **1.5** | 22.1 km | CAMYAYLA-ODEMIS (IZMIR) |
-| 2026-12-23 16:03:51 | **1.7** | 10.1 km | OTLAKBASI-MURADIYE (VAN) |
-| 2026-12-23 15:47:28 | **1.4** | 17.6 km | BALAKLI-MURADIYE (VAN) |
-| 2026-12-23 15:21:42 | **1.7** | 16.5 km | YEMISLI-SIMAV (KUTAHYA) |
+| 2026-12-23 22:40:38 | **3.3** | 68.5 km | HISARONU-MARMARIS (MUGLA) |
+| 2026-12-23 22:30:23 | **2.6** | 5.7 km | HIRKATEPE-BEYPAZARI (ANKARA) |
+| 2026-12-23 21:56:55 | **2.1** | 8.1 km | KOCASABAN-MURADIYE (VAN) |
+| 2026-12-23 21:18:42 | **2.9** | 5 km | EGE DENIZI |
+| 2026-12-23 21:05:20 | **1.3** | 18.7 km | MINEHUYUK-TURKOGLU (KAHRAMANMARAS) |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
-* **Anlık Konum:** Enlem: `-49.8361` | Boylam: `18.6957` ([Haritada Gör](https://www.google.com/maps?q=-49.8361,18.6957))
+* **Anlık Konum:** Veri yok
