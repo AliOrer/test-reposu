@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **26.12.2026 04:57** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **26.12.2026 11:15** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
 | **USD / TRY** | 51.60 ₺ |
 | **EUR / TRY** | 55.19 ₺ |
-| **Gram Altın** | 5,993.46 ₺ |
-| **Bitcoin (BTC)** | $49,988 |
+| **Gram Altın** | 5,990.12 ₺ |
+| **Bitcoin (BTC)** | $49,218 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 9.0°C (Hissedilen: 8.4°C) | Nem: %98 | Rüzgar: 2.3 km/s
-* **Hava Kalitesi:** AQI: 48 | PM2.5: 13.6 | UV İndeksi: 0.0
+* **Hava Durumu:** 14.2°C (Hissedilen: 12.7°C) | Nem: %71 | Rüzgar: 8.2 km/s
+* **Hava Kalitesi:** AQI: 43 | PM2.5: 12.1 | UV İndeksi: 0.75
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-26 04:48:25 | **1.4** | 5.3 km | CAVUSLAR-GULNAR (MERSIN) |
-| 2026-12-26 04:41:30 | **1.3** | 4.8 km | KATRANDAGI-EMET (KUTAHYA) |
-| 2026-12-26 04:10:13 | **1.2** | 8.1 km | PASALI-PINARBASI (KAYSERI) |
-| 2026-12-26 04:05:31 | **2.1** | 7.4 km | BALAKLI-MURADIYE (VAN) |
-| 2026-12-26 04:04:59 | **1.5** | 3.8 km | YUKARIBURANDERE-PINARBASI (KAYSERI) |
+| 2026-12-26 09:37:20 | **1.8** | 14.5 km | SEKLI-BEYPAZARI (ANKARA) |
+| 2026-12-26 09:27:39 | **1.8** | 8.4 km | SOGUTONU-MECITOZU (CORUM) |
+| 2026-12-26 08:33:47 | **1.4** | 7.9 km | EFENDIKOY-KESKIN (KIRIKKALE) |
+| 2026-12-26 07:40:02 | **1.6** | 11.1 km | TEFENNI (BURDUR) |
+| 2026-12-26 06:41:23 | **1.6** | 8.2 km | KOSK KOYU-MURADIYE (VAN) |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
-* **Anlık Konum:** Enlem: `38.4973` | Boylam: `-17.5935` ([Haritada Gör](https://www.google.com/maps?q=38.4973,-17.5935))
+* **Anlık Konum:** Veri yok
