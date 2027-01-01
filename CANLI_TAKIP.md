@@ -1,27 +1,27 @@
 # 📡 Canlı Veri ve Takip Sistemi
 
-> Son Güncelleme: **31.12.2026 22:21** (TSİ) — *Her saat başı otomatik güncellenir.*
+> Son Güncelleme: **01.01.2027 04:05** (TSİ) — *Her saat başı otomatik güncellenir.*
 
 ### 💰 Piyasa ve Emtia
 | Gösterge | Güncel Değer |
 | :--- | :--- |
 | **USD / TRY** | 51.84 ₺ |
 | **EUR / TRY** | 54.87 ₺ |
-| **Gram Altın** | 5,925.20 ₺ |
-| **Bitcoin (BTC)** | $49,149 |
+| **Gram Altın** | 5,925.29 ₺ |
+| **Bitcoin (BTC)** | $49,239 |
 
 ### 🌤️ İzmir Hava ve Çevre Durumu
-* **Hava Durumu:** 3.3°C (Hissedilen: 0.8°C) | Nem: %89 | Rüzgar: 4.0 km/s
-* **Hava Kalitesi:** AQI: 68 | PM2.5: 65.2 | UV İndeksi: 0.0
+* **Hava Durumu:** 4.8°C (Hissedilen: 2.8°C) | Nem: %88 | Rüzgar: 2.9 km/s
+* **Hava Kalitesi:** AQI: 41 | PM2.5: 16.0 | UV İndeksi: 0.0
 
 ### 🌍 Türkiye Son 5 Deprem (Kandilli)
 | Tarih / Saat | Büyüklük | Derinlik | Bölge |
 | :--- | :---: | :---: | :--- |
-| 2026-12-31 21:05:38 | **2.2** | 3.2 km | YUNANISTAN |
-| 2026-12-31 20:51:26 | **2.2** | 5 km | AKSAAGAC-SAIMBEYLI (ADANA) |
-| 2026-12-31 20:45:00 | **3.6** | 12.4 km | GIRIT ADASI (AKDENIZ) |
-| 2026-12-31 20:17:56 | **1.4** | 5 km | CINARCIK (YALOVA) |
-| 2026-12-31 20:02:45 | **2.1** | 13.6 km | CAKIRGUMUS-LADIK (SAMSUN) |
+| 2027-01-01 03:26:31 | **1.3** | 5 km | BOLUKKAYA-PUTURGE (MALATYA) |
+| 2027-01-01 03:13:08 | **2.5** | 9.3 km | EGE DENIZI |
+| 2027-01-01 03:09:34 | **1.5** | 8.1 km | KAPIKAYA-ILIC (ERZINCAN) |
+| 2027-01-01 02:48:41 | **3.6** | 6.6 km | GIRIT ADASI (AKDENIZ) |
+| 2027-01-01 02:40:27 | **1.9** | 1.8 km | EGE DENIZI |
 
 ### 🛰️ Uluslararası Uzay İstasyonu (ISS)
-* **Anlık Konum:** Enlem: `19.3319` | Boylam: `24.4101` ([Haritada Gör](https://www.google.com/maps?q=19.3319,24.4101))
+* **Anlık Konum:** Enlem: `-50.6600` | Boylam: `-154.1833` ([Haritada Gör](https://www.google.com/maps?q=-50.6600,-154.1833))
